@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Ensure display env vars are available when Chrome launches this as a subprocess
+export DISPLAY="${DISPLAY:-:0}"
+export XAUTHORITY="${XAUTHORITY:-$HOME/.Xauthority}"
+export WAYLAND_DISPLAY="${WAYLAND_DISPLAY:-wayland-0}"
+export XDG_RUNTIME_DIR="${XDG_RUNTIME_DIR:-/run/user/$(id -u)}"
+exec "/home/hungnguyen/Speaksel/native_host/venv/bin/python3" "/home/hungnguyen/Speaksel/native_host/main.py" "$@"

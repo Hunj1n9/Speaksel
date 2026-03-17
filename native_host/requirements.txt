@@ -1,0 +1,18 @@
+# Speaksel OCR TTS — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# System package required for OCR:
+#   sudo apt install tesseract-ocr tesseract-ocr-deu
+
+# OCR
+pytesseract>=0.3.13
+Pillow>=10.0.0
+
+# TTS (Microsoft Edge neural voices — free, no API key, needs internet)
+edge-tts>=6.1.9
+
+# Audio playback
+pygame>=2.5.2
+
+# Language detection (auto-detect feature)
+langdetect>=1.0.9
